@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfectus Pitch Music Academy</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2 class="logo">Perfectus Pitch</h2>
+
+  <ul id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="menu" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- HERO -->
+<header id="home" class="hero">
+
+  <!-- HERO IMAGE -->
+  <img src="P.P LOGO.png" alt="Music Academy" class="hero-img">
+
+  <div class="overlay">
+    <h1>Perfectus Pitch Music Academy</h1>
+    <p>Find Your Rhythm 🎵</p>
+
+    <div class="hero-buttons">
+      <a href="tel:0735613177" class="btn">Call Now</a>
+      <a href="https://wa.me/254735613177" target="_blank" class="btn whatsapp">WhatsApp</a>
+    </div>
+  </div>
+
+</header>
+
+<!-- BACKGROUND SWITCH -->
+<div class="bg-switch">
+  <button onclick="changeBg('images/bg2.jpg')">BG1</button>
+  <button onclick="changeBg('images/bg2.jpg')">BG2</button>
+  <button onclick="changeBg('images/bg2.jpg')">LOGO</button>
+</div>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+  <h2>Our Services</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="Squier Affinity Series Precision Bass Pack, 3-Color Sunburst, Laurel Fingerboard, with Gig Bag and Rumble 15 Amp.jfif" alt="Bass Guitar">
+      <p>Bass Guitar</p>
+    </div>
+
+    <div class="card">
+      <img src="download (31).jfif" alt="Lead Guitar">
+      <p>Lead Guitar</p>
+    </div>
+
+    <div class="card">
+      <img src="download (33).jfif" alt="Violin">
+      <p>Violin</p>
+    </div>
+
+    <div class="card">
+      <img src="download (29).jfif" alt="Drumset">
+      <p>Drumset</p>
+    </div>
+
+    <div class="card">
+      <img src="Moukey 41_ Acoustic Guitar for Beginners Adult Teen Full Size Guitarra Acustica with Chord Poster, Gig Bag, Tuner,Steel Strings, Capo, Strap - Black.jfif" alt="Acoustic Guitar">
+      <p>Acoustic Guitar</p>
+    </div>
+
+    <div class="card">
+      <img src="download (32).jfif" alt="Vocal Training">
+      <p>Vocal Training</p>
+    </div>
+
+    <div class="card">
+      <img src="6 Ways to Improve Your Choir Practice.jfif" alt="Choir Training">
+      <p>Choir Training</p>
+    </div>
+
+    <div class="card">
+      <img src="Focusrite Focusrite Scarlett Studio Solo 3nd Gen w KRK RP5G4 H___.jfif" alt="Music Production">
+      <p>Music Production</p>
+    </div>
+
+    <div class="card">
+      <img src="Elements of music.jfif" alt="Music Theory">
+      <p>Music Theory</p>
+    </div>
+
+    <div class="card">
+      <img src="Facebook.jfif" alt="Equipment Consultancy">
+      <p>Equipment Consultancy</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery">
+  <h2>Student Gallery</h2>
+
+  <div class="gallery-grid">
+    <img src="ChatGPT Image Apr 28, 2026, 11_39_06 AM.png" alt="Student performance">
+    <img src="ChatGPT Image May 20, 2026, 09_05_06 AM.png" alt="Practice session">
+    <img src="ChatGPT Image May 20, 2026, 09_12_36 AM.png" alt="Choir group">
+    <img src="ChatGPT Image May 20, 2026, 12_41_27 PM.png" alt="Studio recording">
+  </div>
+
+  <!-- Upload Preview -->
+  <input type="file" id="upload" multiple accept="image/*">
+  <div id="preview"></div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="testimonial">
+  <h2>What Students Say</h2>
+  <blockquote>
+    "Amazing training! I improved my guitar skills in weeks!"
+  </blockquote>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Start Your Music Journey Today</h2>
+  <a href="#contact" class="btn">Enroll Now</a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+
+  <form action="https://formspree.io/f/yourFormID" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <div class="contact-info">
+    <p>📞 0735613177</p>
+    <p>📧 muigaimwaura19@gmail.com</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Perfectus Pitch Music Academy</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
